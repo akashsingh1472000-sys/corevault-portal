@@ -1177,7 +1177,7 @@
       resultBox.classList.remove('hidden');
 
       // 1. Basic Format Validation
-      const tokenRegex = /^CRV-(SOD|LIC|AUTH|REM|RECON)-([A-Z0-9]{8})([A-Z0-9]{4})$/;
+      const tokenRegex = /^CRV-(SOD|LIC|AUTH|REM|RECON|INV)-([A-Z0-9]{8})([A-Z0-9]{4})$/;
       const match = token.match(tokenRegex);
 
       if (!match) {
@@ -1222,7 +1222,11 @@
     scope: "Statutory Confidentiality, Air-Gapped Data Handling & Bilateral Governance Protocol" 
 },
         'REM': { name: "CoreVault Advisory | Role Remediation & Architecture Suite", scope: "Authorizations Re-engineering & Toxic Combination Separation" },
-        'RECON': { name: "CoreVault Advisory | Pre-SoD & Table Security", scope: "S_TABU_DIS / S_DEVELOP / Direct Table Maintenance Forensics" }
+        'RECON': { name: "CoreVault Advisory | Pre-SoD & Table Security", scope: "S_TABU_DIS / S_DEVELOP / Direct Table Maintenance Forensics" },
+       'INV': {
+          name: "CoreVault Advisory | Official Tax Invoice & Commercial Billing",
+          scope: "Statutory Commercial Billing, GST / SAC 998313 & Electronic Settlement Attestation"
+        }
       };
 
       const deliverable = moduleMap[moduleType];
